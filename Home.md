@@ -2,8 +2,18 @@
 
 Do you want to gain better physical control over your collections in ArchivesSpace, but don't know where to start? This guide is for you!
 
-## What is in this toolbox?
+## What's in the ArchivesSpace Collection Control Toolbox
 
-The toolbox contains a number of standalone Python and SQL scripts, as well as a few GUIs that package those scripts together in an easy-to-use format.
-
+* Standalone SQL scripts to: 
+  * analyze collection control data before update
+  * prepare update spreadsheets
+  * report on data after update
+* ...Coming Soon: Standalone Python scripts to analyze EAD...
+* ...In Progress: Data cleaning tools...
+* Spreadsheet templates in which to enter collection control data
+* Standalone Python scripts to make bulk updates to collection control data
+* Simple GUIs which package standalone scripts into easy-to-use interfaces
+* ....FAQ - Logistics, APIs, SQL, etc....
+* ...Screencast tutorials...
+* Suggestions for further study
 
