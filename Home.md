@@ -17,3 +17,10 @@ Do you want to gain better physical control over your collections in ArchivesSpa
 * ...Screencast tutorials...
 * Suggestions for further study
 
+## General Tips:
+
+* Test all scripts thoroughly before running in production
+  * ...How to install a TEST instance of AS if you don't already have one...
+* Use SQL queries to analyze and report on ArchivesSpace collection control data; don't make updates/changes to your data via the database/SQL unless you absolutely have to
+* Instead, use/modify the included Python scripts to add and update collection control data quickly and in bulk via the ArchivesSpace API
+* ...
